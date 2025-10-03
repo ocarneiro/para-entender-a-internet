@@ -1248,3 +1248,11 @@ Sim minha gente, a rainha icone da musica pupular brasileira, Elza Soares se des
 
 [![ElzaOtaku](https://i.ytimg.com/vi/OWM6u35dvvc/hqdefault.jpg)](https://www.youtube.com/watch?v=OWM6u35dvvc)
 </details>
+
+<details id=154>
+<summary><h2> Laurinha do Camarao </h2></summary>
+
+Laurinha do Camarao nas praias do Rio de Janeiro:
+
+[![Laurinha](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4n8dIk5poV8hPFVIyXOxdWq0uqn-AJqShKw&s)](https://www.youtube.com/shorts/pGzeLtQ8pnc)
+</details>
